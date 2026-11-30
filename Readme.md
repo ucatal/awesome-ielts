@@ -94,6 +94,8 @@ Thanks to all
 
 * [IELTS Online Tests](https://ieltsonlinetests.com/) IELTS exams paper ONLINE completely
 
+* [BandLadder](https://bandladder.com/ielts-mock-test) - IELTS Academic and General Training prep with 50+ full mocks, 50,000+ practice questions, free Reading and Listening tests, and AI feedback for Writing and Speaking.
+
 * [IELTS-exam.net](https://www.ielts-exam.net/) All kind of resources for studying on IELTS
 
 * [Fast Reading](https://www.huffingtonpost.com/tim-ferriss/speed-reading_b_5317784.html)
