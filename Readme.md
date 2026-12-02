@@ -77,6 +77,7 @@ Thanks to all
 
 * [IELTS Speaking Mock Test](https://ielts-speaking-mock.coze.site/) - Full Part 1–3 mock test with a British AI examiner and a four-criterion band estimate. Free, no sign-up
 * [Ashore IELTS Speaking Questions](https://tryashore.com/ielts/speaking/questions/2026-september-december) Free Sep-Dec 2026 question bank and Part 2 cue cards, no sign-up; also a free [band calculator](https://tryashore.com/ielts/band-calculator)
+* [Kahoyo](https://kahoyo.com/?ref=gh-awesome-ielts) Mock IELTS Speaking test with an AI examiner who asks the questions out loud; Part 1 is free, no account
 
 ## Vocabulary
 
