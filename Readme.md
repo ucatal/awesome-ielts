@@ -8,20 +8,26 @@ Contributions are always welcome!
 
 Thanks to all
 
-* [Awesome IELTS resources](#awesome-ielts)
-  * [Intoduction To IELTS](#introielts)
+* [Awesome IELTS resources](#awesome-ielts-resources)
+  * [Introduction To IELTS](#intro-ielts)
   * [Listening](#listening)
   * [Reading](#reading)
   * [Writing](#writing)
   * [Speaking](#speaking)
   * [Vocabulary](#vocabulary)
   * [Others](#others)
-  * [Youtube Channels](#youtubechannels)
-  * [Podcasts] (#podcasts)
+  * [Youtube Channels](#youtube-channels)
+  * [Podcasts](#podcasts)
 
 ## Intro IELTS
 
 * [What is IELTS](http://takeielts.britishcouncil.org/choose-ielts/what-ielts) - What is IELTS
+
+* [IELTS Official Preparation](https://ielts.org/take-a-test/preparation-resources) - Free official sample questions and preparation materials from the test owners
+
+* [IDP IELTS Prepare](https://ielts.idp.com/prepare) - Free official practice tests, webinars and tips from IDP
+
+* [Cambridge English IELTS](https://www.cambridgeenglish.org/exams-and-tests/ielts/) - Test format, sample papers and official Cambridge preparation books
 
 ## Listening
 
@@ -43,11 +49,15 @@ Thanks to all
 
 * [IELTS Listening Paraphrase](https://shelfom.github.io/ielts-listening-paraphrase/) - Hear the tested words from Cambridge IELTS 11–20 and pick their paraphrases by ear, with British audio. Free, open source
 
+* [TED Talks](https://www.ted.com/talks) - Thousands of academic-style talks with transcripts and subtitles, ideal for Section 4 lecture practice
+
 ## Reading
 
 * [IELTS Up Reading](http://ielts-up.com/reading/ielts-reading-test.html)
 
 * [IELTS Reading Paraphrase](https://shelfom.github.io/ielts-reading-paraphrase/) - Match question wording to passage wording across 120 Cambridge IELTS passages. Free, open source
+
+* [Breaking News English](https://breakingnewsenglish.com/) - Free graded news lessons at seven levels for daily reading practice
 
 ## Writing
 
@@ -69,6 +79,10 @@ Thanks to all
 
 * [BandCheck](https://bandcheck.app/) - Free AI band estimate for Task 1 and Task 2 essays, with a band for each official criterion
 
+* [Write & Improve](https://writeandimprove.com/) - Free writing feedback tool by Cambridge University Press & Assessment
+
+* [LanguageTool](https://languagetool.org/) - Open-source grammar, spelling and style checker for proofreading essays
+
 ## Speaking
 
 * [VocaFlare AI](https://vocaflare.com/en/ai) - Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
@@ -88,6 +102,8 @@ Thanks to all
 
 * [WitSpeak](https://witspeak.ai/ielts-speaking) - IELTS-style speaking practice with an AI examiner (practice estimates, not official scores)
 
+* [YouGlish](https://youglish.com/) - Hear how any word or phrase is pronounced in real YouTube videos, with UK/US/AU accent filters
+
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
@@ -99,6 +115,12 @@ Thanks to all
 * 
 
 * [AWL 570 Flashcards](https://shelfom.github.io/awl-570-flashcards/) - All 570 Academic Word List headwords with UK/US audio, definitions, collocations and examples. Free, open source
+
+* [Oxford 3000 and 5000](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000) - Core English word lists by CEFR level from Oxford Learner's Dictionaries
+
+* [Cambridge Dictionary](https://dictionary.cambridge.org/) - Learner-friendly definitions, UK/US audio and example sentences
+
+* [Anki](https://apps.ankiweb.net/) - Free, open-source spaced-repetition flashcards for memorising vocabulary
 
 ## Others
 
@@ -146,6 +168,10 @@ Thanks to all
 
 * [Engvid](https://www.engvid.com/)
 
+* [E2 IELTS](https://www.youtube.com/@E2IELTS) - Strategy lessons and full walkthroughs for every section of the test
+
+* [IELTS Advantage](https://www.youtube.com/@IELTSAdvantage) - Writing and speaking lessons aimed at Band 7+
+
 ## Podcasts
 
 * [The All Ears English Podcast](https://www.allearsenglish.com/) I really love these podcasts
@@ -153,3 +179,7 @@ Thanks to all
 * [elllo](http://elllo.org/)
 
 * [Espresso English](https://www.espressoenglish.net/)
+
+* [BBC 6 Minute English](https://www.bbc.co.uk/learningenglish/english/features/6-minute-english) - Short episodes on current topics with transcripts and vocabulary lists
+
+* [Luke's English Podcast](https://teacherluke.co.uk/) - Long-form, natural British English conversations for advanced listening
