@@ -62,6 +62,7 @@ Thanks to all
 
 * [IELTS Writing Band 6 to 8](https://shelfom.github.io/ielts-writing-band-6-to-8/) - Rewrite 561 Band 6 sentences at Band 8 and compare. Free, open source
 * [Band Score Checker](https://bandscorechecker.com/) - Free AI band scores for IELTS Writing Task 1 and Task 2 on all four criteria (1 check a day without an account; paid plan adds full corrections)
+* [BandCheck](https://bandcheck.app/) Free AI band estimate for Task 1 and Task 2 essays, with a band for each official criterion
 
 ## Speaking
 
