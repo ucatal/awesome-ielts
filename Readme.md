@@ -123,6 +123,7 @@ Thanks to all
 * [IELTS-exam.net](https://www.ielts-exam.net/) All kind of resources for studying on IELTS
 
 * [Fast Reading](https://www.huffingtonpost.com/tim-ferriss/speed-reading_b_5317784.html)
+* [OpenExam Hub](https://openexamhub.org) - Free study planner that turns official IELTS and other language-exam materials into a day-by-day plan, plus a CLB/NCLC converter.
 
 * [CELPIP to IELTS](https://celpiptest.org/learn/celpip-to-ielts) - Free chart from CELPIP-General to IELTS using the IRCC CLB table. Not affiliated with Paragon or IELTS.
 * [Cathoven](https://www.cathoven.com/) - AI band-score feedback for IELTS Writing and Speaking (paid: subscription or pay-per-day)
