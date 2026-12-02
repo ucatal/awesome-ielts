@@ -37,7 +37,7 @@ Thanks to all
 
 * [BBC Podcasts](http://learnenglish.britishcouncil.org/en/listen-and-watch)
 
-* [GetYouTubeTranscript](https://getyoutubetranscript.com/) -Timestamped transcript of any YouTube lecture or talk, to check your answers after dictation or listening practice
+* [GetYouTubeTranscript](https://getyoutubetranscript.com/) - Timestamped transcript of any YouTube lecture or talk, to check your answers after dictation or listening practice
 
 * [British Council Listening](http://takeielts.britishcouncil.org/prepare-your-test/free-ielts-practice-tests/listening-practice-test-1?utm_source=futurelearn&utm_medium=listening_link&utm_content=week-3&utm_campaign=ieltsmooc4-2016)
 
@@ -60,15 +60,19 @@ Thanks to all
 * [Mini IELTS](http://mini-ielts.com/)
 
 * [IELTS Writing Checker](https://ieltswritingchecker.org/) - Criterion feedback and revision guidance for Academic Task 1, General Training Task 1, and Task 2 writing.
+
 * [IELTS Sentence Repair](https://shelfom.github.io/ielts-sentence-repair/) - Correct 195 sentences with common IELTS writing errors. Free, open source
 
 * [IELTS Writing Band 6 to 8](https://shelfom.github.io/ielts-writing-band-6-to-8/) - Rewrite 561 Band 6 sentences at Band 8 and compare. Free, open source
+
 * [Band Score Checker](https://bandscorechecker.com/) - Free AI band scores for IELTS Writing Task 1 and Task 2 on all four criteria (1 check a day without an account; paid plan adds full corrections)
-* [BandCheck](https://bandcheck.app/) Free AI band estimate for Task 1 and Task 2 essays, with a band for each official criterion
+
+* [BandCheck](https://bandcheck.app/) - Free AI band estimate for Task 1 and Task 2 essays, with a band for each official criterion
 
 ## Speaking
 
-* [VocaFlare AI](https://vocaflare.com/en/ai) Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
+* [VocaFlare AI](https://vocaflare.com/en/ai) - Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
+
 * [Verbling](https://www.verbling.com/) For english tutor online
 * [Cambly](https://www.cambly.com/) For daily speaking practice
 
@@ -78,14 +82,16 @@ Thanks to all
   
 * [SpeakingIELTS.com]( http://www.speakingielts.com/) Online simulator for speaking practice
 
-* [IELTS Speaking Mock Test](https://ielts-speaking-mock.coze.site/) - Full Part 1–3 mock test with a British AI examiner and a four-criterion band estimate. Free, no sign-up
-* [Ashore IELTS Speaking Questions](https://tryashore.com/ielts/speaking/questions/2026-september-december) Free Sep-Dec 2026 question bank and Part 2 cue cards, no sign-up; also a free [band calculator](https://tryashore.com/ielts/band-calculator)
-* [Kahoyo](https://kahoyo.com/?ref=gh-awesome-ielts) Mock IELTS Speaking test with an AI examiner who asks the questions out loud; Part 1 is free, no account
-* [WitSpeak]( https://witspeak.ai/ielts-speaking) IELTS-style speaking practice with an AI examiner (practice estimates, not official scores)
+* [Ashore IELTS Speaking Questions](https://tryashore.com/ielts/speaking/questions/2026-september-december) - Free Sep-Dec 2026 question bank and Part 2 cue cards, no sign-up; also a free [band calculator](https://tryashore.com/ielts/band-calculator)
+
+* [Kahoyo](https://kahoyo.com/) - Mock IELTS Speaking test with an AI examiner who asks the questions out loud; Part 1 is free, no account
+
+* [WitSpeak](https://witspeak.ai/ielts-speaking) - IELTS-style speaking practice with an AI examiner (practice estimates, not official scores)
 
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
+
 * [Quizlet](https://quizlet.com) - It's best for learning words easily(Android) (IOS)
 
 * [Forvo](http://forvo.com/)-It's a very good dictionary for pronanciation
@@ -125,9 +131,11 @@ Thanks to all
 * [IELTS-exam.net](https://www.ielts-exam.net/) All kind of resources for studying on IELTS
 
 * [Fast Reading](https://www.huffingtonpost.com/tim-ferriss/speed-reading_b_5317784.html)
+
 * [OpenExam Hub](https://openexamhub.org) - Free study planner that turns official IELTS and other language-exam materials into a day-by-day plan, plus a CLB/NCLC converter.
 
 * [CELPIP to IELTS](https://celpiptest.org/learn/celpip-to-ielts) - Free chart from CELPIP-General to IELTS using the IRCC CLB table. Not affiliated with Paragon or IELTS.
+
 * [Cathoven](https://www.cathoven.com/) - AI band-score feedback for IELTS Writing and Speaking (paid: subscription or pay-per-day)
 
 ## Youtube Channels
