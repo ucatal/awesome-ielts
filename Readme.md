@@ -162,6 +162,8 @@ Thanks to all
 
 * [IELTS Actual Tests](https://ieltsactualtests.com) - Unofficial practice tests rebuilt from test-taker recalls (free tests; some scoring features are paid).
 
+* [Outsmart IELTS band score calculator](https://outsmartielts.com/ielts-band-score-calculator) - Free calculator for the overall IELTS band from your four section scores, with the rounding rule explained.
+
 ## Youtube Channels
 
 * [IELTS Liz](https://www.youtube.com/user/ieltsliz) All kind of resources for studying
