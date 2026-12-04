@@ -61,6 +61,8 @@ Thanks to all
 
 * [ImagineYourBook](https://www.imagineyourbook.com/) - AI book generator that writes a custom English reading book, such as a graded reader or exam revision guide, on topics you choose for extra reading practice (paid: $0 7-day trial with card, then $24.99/month).
 
+* [KioskNews](https://kiosknews.app/) - Free headlines from English-language and other newspapers in 41 countries, each linking to the original article, for daily reading of authentic news
+
 ## Writing
 
 * [IELTS Writing Practice](https://ieltswritingpractice.app/) - Free question bank and timed practice for IELTS Task 1 and Task 2; AI scoring and detailed feedback require a paid plan.
