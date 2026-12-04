@@ -59,6 +59,8 @@ Thanks to all
 
 * [Breaking News English](https://breakingnewsenglish.com/) - Free graded news lessons at seven levels for daily reading practice
 
+* [KioskNews](https://kiosknews.app/) - Free headlines from English-language and other newspapers in 41 countries, each linking to the original article, for daily reading of authentic news
+
 ## Writing
 
 * [IELTS Writing Practice](https://ieltswritingpractice.app/) - Free question bank and timed practice for IELTS Task 1 and Task 2; AI scoring and detailed feedback require a paid plan.
