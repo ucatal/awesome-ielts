@@ -85,6 +85,8 @@ Thanks to all
 
 * [LanguageTool](https://languagetool.org/) - Open-source grammar, spelling and style checker for proofreading essays
 
+* [IELTS Writing Word Counter](https://acedmi.com/ielts/writing/word-count) - Paste a Task 1 or Task 2 answer to count words against the 150 and 250 word minimums, with the official rules on length. Free, no sign-up
+
 ## Speaking
 
 * [VocaFlare AI](https://vocaflare.com/en/ai) - Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
