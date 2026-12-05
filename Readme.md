@@ -128,6 +128,8 @@ Thanks to all
 
 * [Word Ladder Game](https://getwordladder.com/) - Free daily English word ladder, 79,648-word chain puzzle, and printable vocabulary worksheets.
 
+* [Melingva](https://melingva.com/) - English vocabulary for French, Spanish and German speakers: type the missing word in real-life sentences, hear them read aloud and review with spaced repetition (free with a daily limit on new words; paid plan to remove it).
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
