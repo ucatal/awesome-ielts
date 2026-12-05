@@ -172,6 +172,8 @@ Thanks to all
 
 * [Outsmart IELTS band score calculator](https://outsmartielts.com/ielts-band-score-calculator) - Free calculator for the overall IELTS band from your four section scores, with the rounding rule explained.
 
+* [Outsmart IELTS strategy guides](https://outsmartielts.com/guides) - Free guides for each Reading, Listening, Writing and Speaking question type, with a step-by-step method and common mistakes. No sign-up.
+
 ## Youtube Channels
 
 * [IELTS Liz](https://www.youtube.com/user/ieltsliz) All kind of resources for studying
