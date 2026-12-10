@@ -87,6 +87,8 @@ Thanks to all
 
 * [IELTS Writing Word Counter](https://acedmi.com/ielts/writing/word-count) - Paste a Task 1 or Task 2 answer to count words against the 150 and 250 word minimums, with the official rules on length. Free, no sign-up
 
+* [Oxid IELTS Writing Task 2 Checker](https://oxidielts.com/tools/writing-checker) - AI band estimate for Task 2 essays on all four criteria, with corrections (free: 1 check a day without an account; paid plan for more)
+
 ## Speaking
 
 * [VocaFlare AI](https://vocaflare.com/en/ai) - Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
