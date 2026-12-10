@@ -51,6 +51,8 @@ Thanks to all
 
 * [TED Talks](https://www.ted.com/talks) - Thousands of academic-style talks with transcripts and subtitles, ideal for Section 4 lecture practice
 
+* [WinkLingo](https://winklingo.com/en/youtube/channels) - Searchable index of 333M+ YouTube spoken lines and 26,000+ film monologues with bilingual transcripts and a free Chrome, Edge, and Firefox popup dictionary extension for listening and shadowing practice (free tier and free extension; paid plan for unlimited clips and AI breakdowns).
+
 ## Reading
 
 * [IELTS Up Reading](http://ielts-up.com/reading/ielts-reading-test.html)
