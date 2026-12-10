@@ -108,6 +108,8 @@ Thanks to all
 
 * [YouGlish](https://youglish.com/) - Hear how any word or phrase is pronounced in real YouTube videos, with UK/US/AU accent filters
 
+* [Speaking9](https://speaking9.com/) - IELTS Speaking practice app (iOS, Android) for Parts 1-3 that records your answers and gives an estimated band score for each criterion (one free test; paid Premium).
+
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
