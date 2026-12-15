@@ -140,6 +140,8 @@ Thanks to all
 
 * [Ciguang (Word Atlas)](https://api.billswise.cn/app/en/) - 7,298 illustrated IELTS vocabulary words with UK/US audio, interactive word-family map, and FSRS-6 spaced repetition (free open-source web app at [GitHub](https://github.com/designfuchen/word-atlas) + ad-free native iOS app in English, Japanese, Korean, Traditional Chinese, and Simplified Chinese).
 
+* [Kamo](https://kamo.school/en/) - iOS and Android app for building general English grammar and vocabulary from A1 to C1, with explanations in Ukrainian, Polish, Czech or Slovak and spaced-repetition word review (free core course; paid Pro plan).
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
