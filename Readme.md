@@ -188,6 +188,8 @@ Thanks to all
 
 * [IELTS Score Tools in Japanese](https://qordjr2037-ctrl.github.io/ja-ielts-score-tools/) - Free Japanese-language calculators for the overall band (with the .25/.75 rounding rule), Listening/Reading correct answers to band, and Writing Task 1/Task 2 word count. No sign-up.
 
+* [IELTS Band Score Calculator](https://qordjr2037-ctrl.github.io/ielts-band-score-tools/) - Free browser calculators for the overall band (.25/.75 rounding rule), Listening/Reading correct answers to band (Academic and General Training), Writing band from the four criteria, and a Task 1/Task 2 word and structure check. No sign-up; the page also links to a paid Task 2 idea bank.
+
 ## Youtube Channels
 
 * [IELTS Liz](https://www.youtube.com/user/ieltsliz) All kind of resources for studying
