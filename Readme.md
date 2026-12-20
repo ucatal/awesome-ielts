@@ -142,6 +142,8 @@ Thanks to all
 
 * [Kamo](https://kamo.school/en/) - iOS and Android app for building general English grammar and vocabulary from A1 to C1, with explanations in Ukrainian, Polish, Czech or Slovak and spaced-repetition word review (free core course; paid Pro plan).
 
+* [Word Chain Daily](https://wordchaindaily.com/) - Free daily English word chain puzzle played in the browser, with printable worksheets, for vocabulary practice.
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
