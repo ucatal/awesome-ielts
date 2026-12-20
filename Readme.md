@@ -142,6 +142,8 @@ Thanks to all
 
 * [Kamo](https://kamo.school/en/) - iOS and Android app for building general English grammar and vocabulary from A1 to C1, with explanations in Ukrainian, Polish, Czech or Slovak and spaced-repetition word review (free core course; paid Pro plan).
 
+* [Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections) - Free daily 4x4 English word-grouping puzzle that builds thematic vocabulary and wordplay association across 30 boards with zero signup.
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
