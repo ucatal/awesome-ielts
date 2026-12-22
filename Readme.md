@@ -93,6 +93,8 @@ Thanks to all
 
 * [Writing9](https://writing9.com/) - Paste an IELTS Task 1 or Task 2 answer to get an estimated band score with marked grammar, spelling and word-choice mistakes (free demo; paid subscription for unlimited checks).
 
+* [IELTS 9 Writing Checker](https://ielts9.io/tools/ielts-writing-checker) - AI band score for Task 1 and Task 2 on the four official criteria (free: one score a day without an account; paid plan for corrections)
+
 ## Speaking
 
 * [VocaFlare AI](https://vocaflare.com/en/ai) - Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
