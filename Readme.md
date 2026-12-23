@@ -192,6 +192,8 @@ Thanks to all
 
 * [IELTS Band Score Calculator](https://qordjr2037-ctrl.github.io/ielts-band-score-tools/) - Free browser calculators for the overall band (.25/.75 rounding rule), Listening/Reading correct answers to band (Academic and General Training), Writing band from the four criteria, and a Task 1/Task 2 word and structure check. No sign-up; the page also links to a paid Task 2 idea bank.
 
+* [BandMock](https://bandmock.com/) - Timed IELTS practice tests on a computer-test screen for Listening, Reading, Writing and Speaking (Academic and General Training), with answer explanations and a practice band (first 3 tests per section and 1 full mock free; one-time paid plans for the rest).
+
 ## Youtube Channels
 
 * [IELTS Liz](https://www.youtube.com/user/ieltsliz) All kind of resources for studying
