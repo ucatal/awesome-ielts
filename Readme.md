@@ -116,6 +116,8 @@ Thanks to all
 
 * [Speaking9](https://speaking9.com/) - IELTS Speaking practice app (iOS, Android) for Parts 1-3 that records your answers and gives an estimated band score for each criterion (one free test; paid Premium).
 
+* [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) - Record a Speaking answer or drop in an audio file and read back the transcript, to check your answer on paper. Free; Whisper runs in the browser and the audio is not uploaded
+
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
