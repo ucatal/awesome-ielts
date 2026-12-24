@@ -144,6 +144,8 @@ Thanks to all
 
 * [Word Chain Daily](https://wordchaindaily.com/) - Free daily English word chain puzzle played in the browser, with printable worksheets, for vocabulary practice.
 
+* [Reverse Dictation Worksheets](https://deoido.recordarpalabras.com/en/classroom/) - Free printable worksheets and an Anki deck with audio for spelling 114 English words from how they sound.
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
