@@ -116,6 +116,8 @@ Thanks to all
 
 * [Speaking9](https://speaking9.com/) - IELTS Speaking practice app (iOS, Android) for Parts 1-3 that records your answers and gives an estimated band score for each criterion (one free test; paid Premium).
 
+* [IELTS Cue Cards with Model Answers](https://acedmi.com/ielts/speaking/cue-cards) - 10 Part 2 cue cards, each with a model talk and Part 3 follow-up questions. Free, no sign-up
+
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
