@@ -146,6 +146,8 @@ Thanks to all
 
 * [Word Chain Daily](https://wordchaindaily.com/) - Free daily English word chain puzzle played in the browser, with printable worksheets, for vocabulary practice.
 
+* [WordFlippin IELTS vocabulary](https://www.wordflippin.ai/lists/ielts-vocabulary) - 100 IELTS words with meanings and example sentences, with flashcards for review (free tier; paid plan for all features).
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
