@@ -116,6 +116,8 @@ Thanks to all
 
 * [Speaking9](https://speaking9.com/) - IELTS Speaking practice app (iOS, Android) for Parts 1-3 that records your answers and gives an estimated band score for each criterion (one free test; paid Premium).
 
+* [Alopo](https://tryalopo.com/ielts-speaking-practice/) - Free Mac app (Apple silicon, 18+) for practicing Part 3 style discussion out loud with an AI, plus Part 2 cue cards with a timer on the page; no band score.
+
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
