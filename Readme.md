@@ -200,6 +200,8 @@ Thanks to all
 
 * [Magoosh IELTS](https://magoosh.com/ielts/) - Free IELTS study tips, sample questions and lesson videos for all four sections.
 
+* [Lingo Arena](https://lingo-arena.com) - English learning app (CEFR A1–C2) with level-matched vocabulary and grammar practice, explanations for every question, listening, speaking, reading and writing practice, and real-time AI conversation with corrections (free tier; paid plan for full features).
+
 ## Youtube Channels
 
 * [IELTS Liz](https://www.youtube.com/user/ieltsliz) All kind of resources for studying
