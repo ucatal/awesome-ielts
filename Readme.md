@@ -204,6 +204,8 @@ Thanks to all
 
 * [梵诀英语 IELTS Band Calculator](https://language.cc.cd/ielts-band-calculator) - Free, no sign-up IELTS overall band calculator with the .25/.75 rounding rule explained, plus companion tools: [Listening/Reading score converter](https://language.cc.cd/ielts-score-converter), [Writing timer and word counter](https://language.cc.cd/ielts-writing-timer), [Speaking Part 2 timer](https://language.cc.cd/ielts-speaking-part2-timer), [30/45-day study plan generator](https://language.cc.cd/ielts-study-plan) and a [Writing Band 5.5 vs 6.5 guide](https://language.cc.cd/ielts-writing-band-55-vs-65). 
 
+* [IELTSora](https://ieltsora.com) - Free IELTS preparation with 120 full mock tests and AI Writing and Speaking feedback, no subscription.
+
 ## Youtube Channels
 
 * [IELTS Liz](https://www.youtube.com/user/ieltsliz) All kind of resources for studying
