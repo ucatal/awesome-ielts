@@ -120,6 +120,8 @@ Thanks to all
 
 * [IELTS Cue Cards with Model Answers](https://acedmi.com/ielts/speaking/cue-cards) - 10 Part 2 cue cards, each with a model talk and Part 3 follow-up questions. Free, no sign-up
 
+* [Alopo](https://tryalopo.com/ielts-speaking-practice/) - Free Mac app (Apple silicon, 18+) for practicing Part 3 style discussion out loud with an AI, plus Part 2 cue cards with a timer on the page; no band score.
+
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
