@@ -93,6 +93,8 @@ Thanks to all
 
 * [Writing9](https://writing9.com/) - Paste an IELTS Task 1 or Task 2 answer to get an estimated band score with marked grammar, spelling and word-choice mistakes (free demo; paid subscription for unlimited checks).
 
+* [IELTS 9 Writing Checker](https://ielts9.io/tools/ielts-writing-checker) - AI band score for Task 1 and Task 2 on the four official criteria (free: one score a day without an account; paid plan for corrections)
+
 ## Speaking
 
 * [VocaFlare AI](https://vocaflare.com/en/ai) - Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
@@ -115,6 +117,8 @@ Thanks to all
 * [YouGlish](https://youglish.com/) - Hear how any word or phrase is pronounced in real YouTube videos, with UK/US/AU accent filters
 
 * [Speaking9](https://speaking9.com/) - IELTS Speaking practice app (iOS, Android) for Parts 1-3 that records your answers and gives an estimated band score for each criterion (one free test; paid Premium).
+
+* [IELTS Cue Cards with Model Answers](https://acedmi.com/ielts/speaking/cue-cards) - 10 Part 2 cue cards, each with a model talk and Part 3 follow-up questions. Free, no sign-up
 
 * [Alopo](https://tryalopo.com/ielts-speaking-practice/) - Free Mac app (Apple silicon, 18+) for practicing Part 3 style discussion out loud with an AI, plus Part 2 cue cards with a timer on the page; no band score.
 
@@ -145,6 +149,10 @@ Thanks to all
 * [Kamo](https://kamo.school/en/) - iOS and Android app for building general English grammar and vocabulary from A1 to C1, with explanations in Ukrainian, Polish, Czech or Slovak and spaced-repetition word review (free core course; paid Pro plan).
 
 * [Word Chain Daily](https://wordchaindaily.com/) - Free daily English word chain puzzle played in the browser, with printable worksheets, for vocabulary practice.
+
+* [WordFlippin IELTS vocabulary](https://www.wordflippin.ai/lists/ielts-vocabulary) - 100 IELTS words with meanings and example sentences, with flashcards for review (free tier; paid plan for all features).
+
+* [TrioNine](https://trionine.day/) - Free browser word-association puzzle for vocabulary practice, with a new nine-word board daily, hints, explanations and unlimited practice (free with ads).
 
 ## Others
 
@@ -193,6 +201,12 @@ Thanks to all
 * [IELTS Score Tools in Japanese](https://qordjr2037-ctrl.github.io/ja-ielts-score-tools/) - Free Japanese-language calculators for the overall band (with the .25/.75 rounding rule), Listening/Reading correct answers to band, and Writing Task 1/Task 2 word count. No sign-up.
 
 * [IELTS Band Score Calculator](https://qordjr2037-ctrl.github.io/ielts-band-score-tools/) - Free browser calculators for the overall band (.25/.75 rounding rule), Listening/Reading correct answers to band (Academic and General Training), Writing band from the four criteria, and a Task 1/Task 2 word and structure check. No sign-up; the page also links to a paid Task 2 idea bank.
+
+* [Magoosh IELTS](https://magoosh.com/ielts/) - Free IELTS study tips, sample questions and lesson videos for all four sections.
+
+* [梵诀英语 IELTS Band Calculator](https://language.cc.cd/ielts-band-calculator) - Free, no sign-up IELTS overall band calculator with the .25/.75 rounding rule explained, plus companion tools: [Listening/Reading score converter](https://language.cc.cd/ielts-score-converter), [Writing timer and word counter](https://language.cc.cd/ielts-writing-timer), [Speaking Part 2 timer](https://language.cc.cd/ielts-speaking-part2-timer), [30/45-day study plan generator](https://language.cc.cd/ielts-study-plan) and a [Writing Band 5.5 vs 6.5 guide](https://language.cc.cd/ielts-writing-band-55-vs-65). 
+
+* [IELTSora](https://ieltsora.com) - Free IELTS preparation with 120 full mock tests and AI Writing and Speaking feedback, no subscription.
 
 ## Youtube Channels
 
