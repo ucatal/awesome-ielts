@@ -158,6 +158,8 @@ Thanks to all
 * [TrioNine](https://trionine.day/) - Free browser word-association puzzle for vocabulary practice, with a new nine-word board daily, hints, explanations and unlimited practice (free with ads).
 * [Reverse Dictation Worksheets](https://deoido.recordarpalabras.com/en/classroom/) - Free printable worksheets and an Anki deck with audio for spelling 114 English words from how they sound.
 
+* [StarWord](https://star.mateby.com/) - Free, no-login IELTS academic vocabulary web app with 100 Band 7+ words across 10 constellations, Ukiyo-e woodblock illustrations, UK/US and example audio, root mnemonics, 100 confusable-word pairs, printable A4 dictation sheets, and local FSRS spaced repetition (ad-free free web edition; offline iOS app coming soon).
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
