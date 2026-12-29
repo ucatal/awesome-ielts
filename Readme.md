@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A collection of awesome IELTS web sites , tools, applications, and youtube channels.
+A collection of awesome IELTS websites, tools, applications, and YouTube channels.
 
 Contributions are always welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
 
@@ -16,7 +16,7 @@ Thanks to all
   * [Speaking](#speaking)
   * [Vocabulary](#vocabulary)
   * [Others](#others)
-  * [Youtube Channels](#youtube-channels)
+  * [YouTube Channels](#youtube-channels)
   * [Podcasts](#podcasts)
 
 ## Intro IELTS
@@ -33,19 +33,19 @@ Thanks to all
 
 * [High Level Listening](http://www.highlevellistening.com/)
 
-* [IELTS Org](https://www.ielts.org/about-the-test/sample-test-questions)
+* [IELTS.org Sample Questions](https://www.ielts.org/about-the-test/sample-test-questions)
 
 * [Exam English](http://examenglish.com/IELTS/IELTS_listening.html)
 
-* [BBC episode Programs](http://www.bbc.co.uk/programmes/b006qykl)
+* [BBC In Our Time](http://www.bbc.co.uk/programmes/b006qykl)
 
-* [Accent gmu](http://accent.gmu.edu/) -Learn different accents
+* [Speech Accent Archive](http://accent.gmu.edu/) - Learn different accents
 
-* [BBC Podcasts](http://learnenglish.britishcouncil.org/en/listen-and-watch)
+* [British Council Listen and Watch](http://learnenglish.britishcouncil.org/en/listen-and-watch)
 
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/) - Timestamped transcript of any YouTube lecture or talk, to check your answers after dictation or listening practice
 
-* [British Council Listening](http://takeielts.britishcouncil.org/prepare-your-test/free-ielts-practice-tests/listening-practice-test-1?utm_source=futurelearn&utm_medium=listening_link&utm_content=week-3&utm_campaign=ieltsmooc4-2016)
+* [British Council Listening](http://takeielts.britishcouncil.org/prepare-your-test/free-ielts-practice-tests/listening-practice-test-1)
 
 * [IELTS Listening Paraphrase](https://shelfom.github.io/ielts-listening-paraphrase/) - Hear the tested words from Cambridge IELTS 11–20 and pick their paraphrases by ear, with British audio. Free, open source
 
@@ -101,14 +101,11 @@ Thanks to all
 
 * [VocaFlare AI](https://vocaflare.com/en/ai) - Speaking practice app (iOS, Android): voice chat with AI tutors, with corrections on grammar and word choice
 
-* [Verbling](https://www.verbling.com/) For english tutor online
-* [Cambly](https://www.cambly.com/) For daily speaking practice
+* [Verbling](https://www.verbling.com/) - Online English tutors
 
-* [GetspokenApp](http://www.getspokenapp.com/) Practice english with  Coach
+* [Cambly](https://www.cambly.com/) - Daily speaking practice
 
-* [IELTS Speaking Co UK]( http://www.ieltsspeaking.co.uk/) Speaking exercise with vocabulary flashcards
-  
-* [SpeakingIELTS.com]( http://www.speakingielts.com/) Online simulator for speaking practice
+* [SpeakingIELTS.com](http://www.speakingielts.com/) - Online simulator for speaking practice
 
 * [Ashore IELTS Speaking Questions](https://tryashore.com/ielts/speaking/questions/2026-september-december) - Free Sep-Dec 2026 question bank and Part 2 cue cards, no sign-up; also a free [band calculator](https://tryashore.com/ielts/band-calculator)
 
@@ -134,11 +131,11 @@ Thanks to all
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
 
-* [Quizlet](https://quizlet.com) - It's best for learning words easily(Android) (IOS)
+* [Quizlet](https://quizlet.com) - Flashcards for learning words easily (Android, iOS)
 
-* [Forvo](http://forvo.com/)-It's a very good dictionary for pronanciation
+* [Forvo](http://forvo.com/) - A very good dictionary for pronunciation
+
 * [WordHub](https://wordhub.top) - Vocabulary learning platform with etymology-based explanations, spaced repetition, and in-context reading
-* 
 
 * [AWL 570 Flashcards](https://shelfom.github.io/awl-570-flashcards/) - All 570 Academic Word List headwords with UK/US audio, definitions, collocations and examples. Free, open source
 
@@ -170,33 +167,27 @@ Thanks to all
 
 ## Others
 
-* [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
+* [IELTS Liz](http://ieltsliz.com/) - All kinds of resources for studying
 
-* [IELTS simon](http://ielts-simon.com/ielts-help-and-english-pr/) - All kind of resources for studying
+* [IELTS Simon](https://ielts-simon.com/) - Daily lessons, homework correction and video courses from Simon (paid member site; the old free blog has closed)
 
-* [Blog de Cristina](http://www.cristinacabal.com/) - All kind of resources for studying on IELTS
+* [Blog de Cristina](http://www.cristinacabal.com/) - All kinds of resources for studying on IELTS
 
-* [IELTS Advantage](http://ieltsadvantage.com/) - All kind of resources for studying on IELTS
+* [IELTS Advantage](http://ieltsadvantage.com/) - All kinds of resources for studying on IELTS
 
-* [IELTS Buddy](http://www.ieltsbuddy.com/) - All kind of resources for studying on IELTS
+* [IELTS Buddy](http://www.ieltsbuddy.com/) - All kinds of resources for studying on IELTS
 
-* [IELTS Material](http://ieltsmaterial.com/) - All kind of resources for studying on IELTS
+* [IELTS Material](http://ieltsmaterial.com/) - All kinds of resources for studying on IELTS
 
-* [IELTS](http://ieltsielts.com/more/study-plans/) - All kind of resources for studying.And also has a study plan for IELTS.
-
-* [Free Assetments](http://www.canadavisa.com/ielts/free-practice-tests.html) All kind of resources for studying
-
-* [Self Study Materials](http://selfstudymaterials.com/) All kind of resources for studying
+* [Shadow Gym](https://ieltsielts.com/) - Repeat Band 9 IELTS Speaking answers sentence by sentence and see which words came through clearly (free weekly lesson; paid Exam Pass)
 
 * [IELTS Prep](https://github.com/Luxshan2000/ielts-prep) - Free, open-source app with timed practice tests for all four skills and a speaking examiner you talk to. Can run fully on-device with local models.
 
-* [Dialect Blog](http://dialectblog.com/)
-
-* [IELTS Online Tests](https://ieltsonlinetests.com/) IELTS exams paper ONLINE completely
+* [IELTS Online Tests](https://ieltsonlinetests.com/) - Full IELTS practice exams online
 
 * [BandLadder](https://bandladder.com/ielts-mock-test) - IELTS Academic and General Training prep with 50+ full mocks, 50,000+ practice questions, free Reading and Listening tests, and AI feedback for Writing and Speaking.
 
-* [IELTS-exam.net](https://www.ielts-exam.net/) All kind of resources for studying on IELTS
+* [IELTS-exam.net](https://www.ielts-exam.net/) - All kinds of resources for studying on IELTS
 
 * [Fast Reading](https://www.huffingtonpost.com/tim-ferriss/speed-reading_b_5317784.html)
 
@@ -218,7 +209,7 @@ Thanks to all
 
 * [Magoosh IELTS](https://magoosh.com/ielts/) - Free IELTS study tips, sample questions and lesson videos for all four sections.
 
-* [梵诀英语 IELTS Band Calculator](https://language.cc.cd/ielts-band-calculator) - Free, no sign-up IELTS overall band calculator with the .25/.75 rounding rule explained, plus companion tools: [Listening/Reading score converter](https://language.cc.cd/ielts-score-converter), [Writing timer and word counter](https://language.cc.cd/ielts-writing-timer), [Speaking Part 2 timer](https://language.cc.cd/ielts-speaking-part2-timer), [30/45-day study plan generator](https://language.cc.cd/ielts-study-plan) and a [Writing Band 5.5 vs 6.5 guide](https://language.cc.cd/ielts-writing-band-55-vs-65). 
+* [梵诀英语 IELTS Band Calculator](https://language.cc.cd/ielts-band-calculator) - Free, no sign-up IELTS overall band calculator with the .25/.75 rounding rule explained, plus companion tools: [Listening/Reading score converter](https://language.cc.cd/ielts-score-converter), [Writing timer and word counter](https://language.cc.cd/ielts-writing-timer), [Speaking Part 2 timer](https://language.cc.cd/ielts-speaking-part2-timer), [30/45-day study plan generator](https://language.cc.cd/ielts-study-plan) and a [Writing Band 5.5 vs 6.5 guide](https://language.cc.cd/ielts-writing-band-55-vs-65).
 
 * [IELTSora](https://ieltsora.com) - Free IELTS preparation with 120 full mock tests and AI Writing and Speaking feedback, no subscription.
 
@@ -230,11 +221,11 @@ Thanks to all
 
 * [Lingo Arena](https://lingo-arena.com) - English learning app (CEFR A1–C2) with level-matched vocabulary and grammar practice, explanations for every question, listening, speaking, reading and writing practice, and real-time AI conversation with corrections (free tier; paid plan for full features).
 
-## Youtube Channels
+## YouTube Channels
 
-* [IELTS Liz](https://www.youtube.com/user/ieltsliz) All kind of resources for studying
+* [IELTS Liz](https://www.youtube.com/user/ieltsliz) - All kinds of resources for studying
 
-* [IELTS Official](https://www.youtube.com/user/IELTSOfficial) Tips and tricks for preparation
+* [IELTS Official](https://www.youtube.com/user/IELTSOfficial) - Tips and tricks for preparation
 
 * [Engvid](https://www.engvid.com/)
 
@@ -244,7 +235,7 @@ Thanks to all
 
 ## Podcasts
 
-* [The All Ears English Podcast](https://www.allearsenglish.com/) I really love these podcasts
+* [The All Ears English Podcast](https://www.allearsenglish.com/) - I really love these podcasts
 
 * [elllo](http://elllo.org/)
 
