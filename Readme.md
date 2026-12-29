@@ -128,6 +128,8 @@ Thanks to all
 
 * [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) - Record a Speaking answer or drop in an audio file and read back the transcript, to check your answer on paper. Free; Whisper runs in the browser and the audio is not uploaded
 
+* [IELTS Study Lab – Free Speaking Practice](https://ieltsstudylab.blogspot.com/p/free-ielts-speaking-practice-online.html) - Free browser-based IELTS Speaking Part 1, 2 and 3 mock test with a voice examiner, real timers and instant feedback, with no sign-up.
+
 ## Vocabulary
 
 * [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF
