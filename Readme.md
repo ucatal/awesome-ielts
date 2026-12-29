@@ -94,6 +94,7 @@ Thanks to all
 * [Writing9](https://writing9.com/) - Paste an IELTS Task 1 or Task 2 answer to get an estimated band score with marked grammar, spelling and word-choice mistakes (free demo; paid subscription for unlimited checks).
 
 * [IELTS 9 Writing Checker](https://ielts9.io/tools/ielts-writing-checker) - AI band score for Task 1 and Task 2 on the four official criteria (free: one score a day without an account; paid plan for corrections)
+* [Oxid IELTS Writing Task 2 Checker](https://oxidielts.com/tools/writing-checker) - AI band estimate for Task 2 essays on all four criteria, with corrections (free: 1 check a day without an account; paid plan for more)
 
 ## Speaking
 
