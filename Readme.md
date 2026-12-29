@@ -155,6 +155,7 @@ Thanks to all
 * [WordFlippin IELTS vocabulary](https://www.wordflippin.ai/lists/ielts-vocabulary) - 100 IELTS words with meanings and example sentences, with flashcards for review (free tier; paid plan for all features).
 
 * [TrioNine](https://trionine.day/) - Free browser word-association puzzle for vocabulary practice, with a new nine-word board daily, hints, explanations and unlimited practice (free with ads).
+* [Reverse Dictation Worksheets](https://deoido.recordarpalabras.com/en/classroom/) - Free printable worksheets and an Anki deck with audio for spelling 114 English words from how they sound.
 
 ## Others
 
