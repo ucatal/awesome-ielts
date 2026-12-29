@@ -4,12 +4,12 @@ Thanks for helping IELTS students find good resources!
 
 ## Adding a resource
 
-1. Fork the repo and edit `Readme.md`.
+1. Fork the repo and edit `README.md`.
 2. Add your link at the **end** of the right section (Listening, Reading, Writing, Speaking, Vocabulary, Others, YouTube Channels, Podcasts or Spotify Podcasts).
-3. Use exactly this format, with one blank line between entries:
+3. Use exactly this format, with one blank line between entries and a period at the end:
 
    ```
-   * [Name](https://example.com) - Short description of what it offers.
+   - [Name](https://example.com) - Short description of what it offers.
    ```
 
 4. Open a pull request with a clear title, for example `Add Example to Speaking`.
