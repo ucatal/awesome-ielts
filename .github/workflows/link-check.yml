@@ -22,6 +22,7 @@ jobs:
           persist-credentials: false
 
       # 403 and 429 usually mean bot protection, not a dead link.
+      # British Council sites time out for automated checks but work in a browser.
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
@@ -31,6 +32,7 @@ jobs:
             --timeout 30
             --max-retries 3
             --accept 200..=299,403,429
+            --exclude '^https?://(takeielts|learnenglish)\.britishcouncil\.org/'
             Readme.md CONTRIBUTING.md
           output: lychee-report.md
           fail: false
