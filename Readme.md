@@ -94,6 +94,7 @@ Thanks to all
 * [Writing9](https://writing9.com/) - Paste an IELTS Task 1 or Task 2 answer to get an estimated band score with marked grammar, spelling and word-choice mistakes (free demo; paid subscription for unlimited checks).
 
 * [IELTS 9 Writing Checker](https://ielts9.io/tools/ielts-writing-checker) - AI band score for Task 1 and Task 2 on the four official criteria (free: one score a day without an account; paid plan for corrections)
+
 * [Oxid IELTS Writing Task 2 Checker](https://oxidielts.com/tools/writing-checker) - AI band estimate for Task 2 essays on all four criteria, with corrections (free: 1 check a day without an account; paid plan for more)
 
 ## Speaking
@@ -122,7 +123,9 @@ Thanks to all
 * [IELTS Cue Cards with Model Answers](https://acedmi.com/ielts/speaking/cue-cards) - 10 Part 2 cue cards, each with a model talk and Part 3 follow-up questions. Free, no sign-up
 
 * [Alopo](https://tryalopo.com/ielts-speaking-practice/) - Free Mac app (Apple silicon, 18+) for practicing Part 3 style discussion out loud with an AI, plus Part 2 cue cards with a timer on the page; no band score.
+
 * [English Flow IELTS Speaking Part 1 Practice](https://englishflowofficial.github.io/tools/ielts-speaking-part-1-practice.html) - Free browser practice with examiner-style Part 1 questions, answer timer and development check, no sign-up.
+
 * [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) - Record a Speaking answer or drop in an audio file and read back the transcript, to check your answer on paper. Free; Whisper runs in the browser and the audio is not uploaded
 
 ## Vocabulary
@@ -156,9 +159,10 @@ Thanks to all
 * [WordFlippin IELTS vocabulary](https://www.wordflippin.ai/lists/ielts-vocabulary) - 100 IELTS words with meanings and example sentences, with flashcards for review (free tier; paid plan for all features).
 
 * [TrioNine](https://trionine.day/) - Free browser word-association puzzle for vocabulary practice, with a new nine-word board daily, hints, explanations and unlimited practice (free with ads).
+
 * [Reverse Dictation Worksheets](https://deoido.recordarpalabras.com/en/classroom/) - Free printable worksheets and an Anki deck with audio for spelling 114 English words from how they sound.
 
-* [StarWord](https://star.mateby.com/) - Free, no-login IELTS academic vocabulary web app with 100 Band 7+ words across 10 constellations, Ukiyo-e woodblock illustrations, UK/US and example audio, root mnemonics, 100 confusable-word pairs, printable A4 dictation sheets, and local FSRS spaced repetition (ad-free free web edition; offline iOS app coming soon).
+* [StarWord](https://star.mateby.com/) - IELTS vocabulary web app with a Chinese interface: 100 illustrated words with UK/US audio, confusable-word pairs, printable dictation sheets and spaced repetition. Free, no sign-up
 
 * [Verba Vocabulary Level Test](https://verbavocab.com/level-test/) - Two-minute English vocabulary test that estimates your CEFR level (A1 to C2) before you choose word lists; free, no sign-up.
 
@@ -215,9 +219,13 @@ Thanks to all
 * [梵诀英语 IELTS Band Calculator](https://language.cc.cd/ielts-band-calculator) - Free, no sign-up IELTS overall band calculator with the .25/.75 rounding rule explained, plus companion tools: [Listening/Reading score converter](https://language.cc.cd/ielts-score-converter), [Writing timer and word counter](https://language.cc.cd/ielts-writing-timer), [Speaking Part 2 timer](https://language.cc.cd/ielts-speaking-part2-timer), [30/45-day study plan generator](https://language.cc.cd/ielts-study-plan) and a [Writing Band 5.5 vs 6.5 guide](https://language.cc.cd/ielts-writing-band-55-vs-65). 
 
 * [IELTSora](https://ieltsora.com) - Free IELTS preparation with 120 full mock tests and AI Writing and Speaking feedback, no subscription.
+
 * [Daily English Pro](https://www.dailyenglishpro.com/en/mock-tests) - Computer-based IELTS Academic and General Training mock tests with auto-scored Listening and Reading and AI feedback for Writing and Speaking (free account unlocks 6 packs; paid plans for the full library).
+
 * [BandMock](https://bandmock.com/) - Timed IELTS practice tests on a computer-test screen for Listening, Reading, Writing and Speaking (Academic and General Training), with answer explanations and a practice band (first 3 tests per section and 1 full mock free; one-time paid plans for the rest).
+
 * [PTE Core vs IELTS General](https://ptecorepractice.com/pte-core-vs-ielts) - Free comparison of the two tests for Canadian immigration, with a CLB score chart (CLB 4 to 10), format, scoring and result times. No sign-up.
+
 * [Lingo Arena](https://lingo-arena.com) - English learning app (CEFR A1–C2) with level-matched vocabulary and grammar practice, explanations for every question, listening, speaking, reading and writing practice, and real-time AI conversation with corrections (free tier; paid plan for full features).
 
 ## Youtube Channels
