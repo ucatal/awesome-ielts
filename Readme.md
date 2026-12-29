@@ -128,7 +128,7 @@ Thanks to all
 
 * [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) - Record a Speaking answer or drop in an audio file and read back the transcript, to check your answer on paper. Free; Whisper runs in the browser and the audio is not uploaded
 
-* [IELTS Study Lab – Free Speaking Practice](https://ieltsstudylab.blogspot.com/p/free-ielts-speaking-practice-online.html) - Free browser-based IELTS Speaking Part 1, 2 and 3 mock test with a voice examiner, real timers and instant feedback, with no sign-up.
+* [IELTS Study Lab – Free Speaking Practice](https://ieltsstudylab.blogspot.com/p/free-ielts-speaking-practice-online.html) - Browser practice for Speaking Parts 1 to 3 with a voice examiner and timers; feedback covers word count, speed and filler words, no band score. Free with ads, no sign-up
 
 ## Vocabulary
 
