@@ -211,6 +211,7 @@ Thanks to all
 * [IELTSora](https://ieltsora.com) - Free IELTS preparation with 120 full mock tests and AI Writing and Speaking feedback, no subscription.
 * [Daily English Pro](https://www.dailyenglishpro.com/en/mock-tests) - Computer-based IELTS Academic and General Training mock tests with auto-scored Listening and Reading and AI feedback for Writing and Speaking (free account unlocks 6 packs; paid plans for the full library).
 * [BandMock](https://bandmock.com/) - Timed IELTS practice tests on a computer-test screen for Listening, Reading, Writing and Speaking (Academic and General Training), with answer explanations and a practice band (first 3 tests per section and 1 full mock free; one-time paid plans for the rest).
+* [PTE Core vs IELTS General](https://ptecorepractice.com/pte-core-vs-ielts) - Free comparison of the two tests for Canadian immigration, with a CLB score chart (CLB 4 to 10), format, scoring and result times. No sign-up.
 
 ## Youtube Channels
 
