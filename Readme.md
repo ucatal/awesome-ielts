@@ -154,6 +154,8 @@ Thanks to all
 
 * [TrioNine](https://trionine.day/) - Free browser word-association puzzle for vocabulary practice, with a new nine-word board daily, hints, explanations and unlimited practice (free with ads).
 
+* [Verba Vocabulary Level Test](https://verbavocab.com/level-test/) - Two-minute English vocabulary test that estimates your CEFR level (A1 to C2) before you choose word lists; free, no sign-up.
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
