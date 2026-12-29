@@ -160,6 +160,8 @@ Thanks to all
 
 * [StarWord](https://star.mateby.com/) - Free, no-login IELTS academic vocabulary web app with 100 Band 7+ words across 10 constellations, Ukiyo-e woodblock illustrations, UK/US and example audio, root mnemonics, 100 confusable-word pairs, printable A4 dictation sheets, and local FSRS spaced repetition (ad-free free web edition; offline iOS app coming soon).
 
+* [Verba Vocabulary Level Test](https://verbavocab.com/level-test/) - Two-minute English vocabulary test that estimates your CEFR level (A1 to C2) before you choose word lists; free, no sign-up.
+
 ## Others
 
 * [IELTS Liz](http://ieltsliz.com/) - All kind of resources for studying
