@@ -5,7 +5,7 @@ Thanks for helping IELTS students find good resources!
 ## Adding a resource
 
 1. Fork the repo and edit `Readme.md`.
-2. Add your link at the **end** of the right section (Listening, Reading, Writing, Speaking, Vocabulary, Others, YouTube Channels or Podcasts).
+2. Add your link at the **end** of the right section (Listening, Reading, Writing, Speaking, Vocabulary, Others, YouTube Channels, Podcasts or Spotify Podcasts).
 3. Use exactly this format, with one blank line between entries:
 
    ```

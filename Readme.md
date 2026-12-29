@@ -18,6 +18,7 @@ Thanks to all
   * [Others](#others)
   * [YouTube Channels](#youtube-channels)
   * [Podcasts](#podcasts)
+  * [Spotify Podcasts](#spotify-podcasts)
 
 ## Intro IELTS
 
@@ -244,3 +245,25 @@ Thanks to all
 * [BBC 6 Minute English](https://www.bbc.co.uk/learningenglish/english/features/6-minute-english) - Short episodes on current topics with transcripts and vocabulary lists
 
 * [Luke's English Podcast](https://teacherluke.co.uk/) - Long-form, natural British English conversations for advanced listening
+
+## Spotify Podcasts
+
+* [IELTS Energy English 7+](https://open.spotify.com/show/7kthTfR6pBrhhLhfHki3JO) - Strategies for all four skills, aimed at Band 7+
+
+* [IELTS Speaking for Success](https://open.spotify.com/show/5ISJgLQXgXRzeumkV4eR40) - Model speaking answers with natural, advanced vocabulary
+
+* [IELTS Podcast](https://open.spotify.com/show/3GWxZN0PdWj4PTrXbBSPxy) - Exam techniques and vocabulary
+
+* [IELTS with Fiona](https://open.spotify.com/show/2TPvj8tyUhY2UHOzU9kyu4) - Grammar, vocabulary and exam strategies
+
+* [IELTSCast](https://open.spotify.com/show/7mYWBsiBoRn6Be2q8M1AiQ) - Pronunciation and speaking practice with "Repeat After Me" lessons
+
+* [My IELTS Classroom Podcast](https://open.spotify.com/show/7mVFDwKNM1S3sRZkjq9Yme) - Longer episodes with detailed exam explanations
+
+* [IELTS Prepare by IDP](https://open.spotify.com/show/0zAuiAuMP5VXuUklKB4McJ) - Official preparation podcast from IDP, a co-owner of IELTS
+
+* [IELTS Writing for Success](https://open.spotify.com/show/3jMikFjwIqXMoM9l2ISq0f) - Essay writing and structure
+
+* [IELTS Plus Podcast](https://open.spotify.com/show/1d5stQMF3SiwU1OEF87qzh) - Speaking topics and ideas
+
+* [Magoosh IELTS English Vocabulary & Dialogue](https://open.spotify.com/show/0NpgeaYNrb85UpGukH74TH) - Short vocabulary and listening episodes
