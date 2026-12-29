@@ -47,8 +47,8 @@ jobs:
           TITLE: Broken links found
         run: |
           head -c 60000 lychee-report.md > body.md
-          number=$(gh issue list --state open --author "app/github-actions" --limit 100 \
-            --json number,title --jq 'map(select(.title == env.TITLE)) | .[0].number // empty')
+          number=$(gh issue list --state open --limit 500 --json number,title,author \
+            --jq 'map(select(.title == env.TITLE and .author.login == "app/github-actions")) | .[0].number // empty')
           if [ -n "$number" ]; then
             gh issue edit "$number" --body-file body.md
           else
