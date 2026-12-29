@@ -148,7 +148,7 @@ Thanks to all
 
 * [Word Ladder Game](https://getwordladder.com/) - Free daily English word ladder, 79,648-word chain puzzle, and printable vocabulary worksheets.
 
-* [Melingva](https://melingva.com/) - English vocabulary for French, Spanish and German speakers: type the missing word in real-life sentences, hear them read aloud and review with spaced repetition (free with a daily limit on new words; paid plan to remove it).
+* [Melingva](https://melingva.com/) - English vocabulary for French, Spanish, German, Italian and Brazilian Portuguese speakers: type the missing word in real-life sentences, hear them read aloud and review with spaced repetition (free with a daily limit on new words; paid plan to remove it).
 
 * [Ciguang (Word Atlas)](https://api.billswise.cn/app/en/) - 7,298 illustrated IELTS vocabulary words with UK/US audio, interactive word-family map, and FSRS-6 spaced repetition (free open-source web app at [GitHub](https://github.com/designfuchen/word-atlas) + ad-free native iOS app in English, Japanese, Korean, Traditional Chinese, and Simplified Chinese).
 
