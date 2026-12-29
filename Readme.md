@@ -123,6 +123,7 @@ Thanks to all
 
 * [Alopo](https://tryalopo.com/ielts-speaking-practice/) - Free Mac app (Apple silicon, 18+) for practicing Part 3 style discussion out loud with an AI, plus Part 2 cue cards with a timer on the page; no band score.
 * [English Flow IELTS Speaking Part 1 Practice](https://englishflowofficial.github.io/tools/ielts-speaking-part-1-practice.html) - Free browser practice with examiner-style Part 1 questions, answer timer and development check, no sign-up.
+* [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) - Record a Speaking answer or drop in an audio file and read back the transcript, to check your answer on paper. Free; Whisper runs in the browser and the audio is not uploaded
 
 ## Vocabulary
 
