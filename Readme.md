@@ -122,6 +122,7 @@ Thanks to all
 * [IELTS Cue Cards with Model Answers](https://acedmi.com/ielts/speaking/cue-cards) - 10 Part 2 cue cards, each with a model talk and Part 3 follow-up questions. Free, no sign-up
 
 * [Alopo](https://tryalopo.com/ielts-speaking-practice/) - Free Mac app (Apple silicon, 18+) for practicing Part 3 style discussion out loud with an AI, plus Part 2 cue cards with a timer on the page; no band score.
+* [English Flow IELTS Speaking Part 1 Practice](https://englishflowofficial.github.io/tools/ielts-speaking-part-1-practice.html) - Free browser practice with examiner-style Part 1 questions, answer timer and development check, no sign-up.
 
 ## Vocabulary
 
