@@ -174,6 +174,8 @@ If this list helped you, a ⭐ helps other students find it.
 
 - [Verba Vocabulary Level Test](https://verbavocab.com/level-test/) - Two-minute English vocabulary test that estimates your CEFR level (A1 to C2) before you choose word lists; free, no sign-up.
 
+- [English Rove: Academic Argument Vocabulary](https://englishrove.com/vocabulary/academic-argument-exercises/) - Free, no-sign-up B2 interactive vocabulary drills with example sentences and instant mistake explanations for academic writing and reading.
+
 ## Others
 
 - [IELTS Simon](https://ielts-simon.com/) - Daily lessons, homework correction and video courses from Simon (paid member site; the old free blog has closed).
