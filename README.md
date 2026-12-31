@@ -138,6 +138,8 @@ If this list helped you, a ⭐ helps other students find it.
 
 - [IELTS Study Lab – Free Speaking Practice](https://ieltsstudylab.blogspot.com/p/free-ielts-speaking-practice-online.html) - Browser practice for Speaking Parts 1 to 3 with a voice examiner and timers; feedback covers word count, speed and filler words, no band score. Free with ads, no sign-up.
 
+- [AccentLoop](https://accentloop.app/) - Browser-based AI accent test (23 English accents, US–UK scale), pronunciation checker, and YouTube caption shadowing with no sign-up for free daily drills (free tier; optional $3.99 3-day pass or Pro subscription for full phoneme breakdowns and higher daily limits; scores are practice estimates, not official IELTS scores).
+
 ## Vocabulary
 
 - [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF.
