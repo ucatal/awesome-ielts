@@ -68,6 +68,8 @@ If this list helped you, a ⭐ helps other students find it.
 
 - [WinkLingo](https://winklingo.com/en/youtube/channels) - Searchable index of 333M+ YouTube spoken lines and 26,000+ film monologues with bilingual transcripts and a free Chrome, Edge, and Firefox popup dictionary extension for listening and shadowing practice (free tier and free extension; paid plan for unlimited clips and AI breakdowns).
 
+- [Collecting your keys](https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/) - Free 63-second listening exercise with ten gaps, sentence replays, a transcript and a printable answer key.
+
 ## Reading
 
 - [IELTS Reading Paraphrase](https://shelfom.github.io/ielts-reading-paraphrase/) - Match question wording to passage wording across 120 Cambridge IELTS passages. Free, open source.
