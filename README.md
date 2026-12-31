@@ -175,6 +175,7 @@ If this list helped you, a ⭐ helps other students find it.
 - [Verba Vocabulary Level Test](https://verbavocab.com/level-test/) - Two-minute English vocabulary test that estimates your CEFR level (A1 to C2) before you choose word lists; free, no sign-up.
 
 - [English Rove: Academic Argument Vocabulary](https://englishrove.com/vocabulary/academic-argument-exercises/) - Free, no-sign-up B2 interactive vocabulary drills with example sentences and instant mistake explanations for academic writing and reading.
+- [Spelling Bee Answers Today Solver](https://spellingbeeanswerstoday.com/solver/) - Free, no-signup Spelling Bee solver for daily vocabulary practice with hints and answers.
 
 ## Others
 
@@ -275,3 +276,4 @@ If this list helped you, a ⭐ helps other students find it.
 ## Contributing
 
 Contributions are always welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
+ 
