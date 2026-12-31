@@ -138,6 +138,8 @@ If this list helped you, a ⭐ helps other students find it.
 
 - [IELTS Study Lab – Free Speaking Practice](https://ieltsstudylab.blogspot.com/p/free-ielts-speaking-practice-online.html) - Browser practice for Speaking Parts 1 to 3 with a voice examiner and timers; feedback covers word count, speed and filler words, no band score. Free with ads, no sign-up.
 
+- [XO English IELTS Speaking Idioms](https://www.xoenglish.com/tools/ielts-speaking-idioms/) - Free, zero-login multi-register audiovisual corpus (4.94M timestamped lines across 29 TV series, 518 films, 6,523 TED talks, and 1,197 books) showing Part 1 conversational vs. Part 3 formal usage ratios with inline dialogue clips.
+
 ## Vocabulary
 
 - [VocaFlare Word Lists](https://vocaflare.com/en/english/words) - Free English word lists by CEFR level (A1 to C2) with meanings and example sentences, downloadable as PDF.
