@@ -176,7 +176,6 @@ If this list helped you, a ⭐ helps other students find it.
 
 - [English Rove: Academic Argument Vocabulary](https://englishrove.com/vocabulary/academic-argument-exercises/) - Free, no-sign-up B2 interactive vocabulary drills with example sentences and instant mistake explanations for academic writing and reading.
 - [Spelling Bee Answers Today Solver](https://spellingbeeanswerstoday.com/solver/) - Free, no-signup Spelling Bee solver for daily vocabulary practice with hints and answers.
-- 
 
 ## Others
 
