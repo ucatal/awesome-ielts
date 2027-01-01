@@ -176,6 +176,8 @@ If this list helped you, a ⭐ helps other students find it.
 
 - [English Rove: Academic Argument Vocabulary](https://englishrove.com/vocabulary/academic-argument-exercises/) - Free, no-sign-up B2 interactive vocabulary drills with example sentences and instant mistake explanations for academic writing and reading.
 
+- [LetsFlash](https://letsflash.org/decks/english/) - Vocabulary flashcards you answer out loud: the word is read to you, your spoken answer is marked correct, close or wrong, and the words it heard are shown on screen. The English decks cover Latin and Greek roots, prefixes and suffixes, and SAT and GRE word lists, so they are general academic vocabulary rather than IELTS-specific. Your first deck needs no account, from its first card to its last; an account is required from the second deck on, and there is a paid tier. Speech recognition is the browser's own, so Chrome works better than Safari.
+
 ## Others
 
 - [IELTS Simon](https://ielts-simon.com/) - Daily lessons, homework correction and video courses from Simon (paid member site; the old free blog has closed).
